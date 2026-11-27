@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.stabu-dev",
+    "module": "Seam",
+    "version": "v1.0-beta",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "Seam-v1.0-beta.jar",
+          "url": "Seam-v1.0-beta.jar",
+          "size": 290764,
+          "sha512": "35aec72f1ac6edef1a6d49d3f91b0c00e5274408293545285a26eab975d9f00c6e428bcc32a8592963c5944a5925d9e399a01e9efaf7185a630afb14144da365",
+          "sha256": "89eecdd2cc98b52f90e118c80ffd4aa829c7696019de3df03928eed56e0e5057",
+          "sha1": "e3d41f1c83a03b2d19893af50afc169ea2762445",
+          "md5": "1172faf06b45c97e8bee8206ba8dbcad"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Seam-v1.0-beta.jar",
+          "url": "Seam-v1.0-beta.jar",
+          "size": 290764,
+          "sha512": "35aec72f1ac6edef1a6d49d3f91b0c00e5274408293545285a26eab975d9f00c6e428bcc32a8592963c5944a5925d9e399a01e9efaf7185a630afb14144da365",
+          "sha256": "89eecdd2cc98b52f90e118c80ffd4aa829c7696019de3df03928eed56e0e5057",
+          "sha1": "e3d41f1c83a03b2d19893af50afc169ea2762445",
+          "md5": "1172faf06b45c97e8bee8206ba8dbcad"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Seam-v1.0-beta-sources.jar",
+          "url": "Seam-v1.0-beta-sources.jar",
+          "size": 62651,
+          "sha512": "0e19d0674f99e2c00df97653eea29f0c525b6f1c0f9d3ede8261d7660cf6aba35ad0914f969c0227b97898310307f8048ad4a03558828a601988284fe71242d4",
+          "sha256": "38701c8ec3d9ae7e86e0fbc6f8819521bffd589135a861817fd41d4662a017ee",
+          "sha1": "a06d57361716a81bcd0f9656b0cf7829b97ab1a9",
+          "md5": "9485af1ccbc522865d5b3d8f6ebd4a9a"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "Seam-v1.0-beta-javadoc.jar",
+          "url": "Seam-v1.0-beta-javadoc.jar",
+          "size": 175483,
+          "sha512": "b3fd703cf410912e0bee4b0813850d7dcd99cdffaa7e9abc2a819e5707badf3bbbf670de490a06691c294e89808519f4f7f87cdbddd708bdd746393bf2c04584",
+          "sha256": "de3b3b989e7800f0cab47a62028a489b87b9ae58c74eeb2d8b7b817fab75e689",
+          "sha1": "435906304d6998bcfc16fc5489e6d3b50b2d48a5",
+          "md5": "1a418cd0f50016273fdf7239db1c9a3e"
+        }
+      ]
+    }
+  ]
+}
